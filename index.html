@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Orbitaly</title>
-<meta name="claude:search" content="Halaman link-in-bio Orbitaly bertema api dan oranye, dengan banner WELCOME bergaya piksel berlatar langit biru, awan, dan bukit hijau, yang hurufnya muncul memantul, bergelombang, dan berkilau di antara kilau putih yang berkedip, serta logo Orbitaly di bagian atas dan nama Orbitaly bergradasi api dengan mahkota piksel yang hurufnya melompat bergantian. Kalimat sambutan muncul huruf demi huruf di kotak dialog ala game RPG. Pengunjung menekan tombol besar untuk membuka channel YouTube, TikTok, dan Instagram Orbitaly; tombol terisi api saat disorot dan memercikkan bara piksel saat diklik. Latar oranye menyala dengan lidah api bergerak dan bara yang beterbangan, mirip halaman Linktree.">
+<meta name="claude:search" content="Halaman link-in-bio Orbitaly bertema api dan oranye, dengan banner langit biru bergaya piksel berisi awan, bukit hijau, dan kilau putih yang berkedip, serta logo Orbitaly di bagian atas dan nama Orbitaly bergradasi api dengan mahkota piksel yang hurufnya melompat bergantian. Kalimat sambutan muncul huruf demi huruf di kotak dialog ala game RPG. Pengunjung menekan tombol besar untuk membuka channel YouTube, TikTok, dan Instagram Orbitaly; tombol terisi api saat disorot dan memercikkan bara piksel saat diklik. Latar oranye menyala dengan lidah api bergerak dan bara yang beterbangan, mirip halaman Linktree.">
 <meta name="description" content="Semua link Orbitaly: YouTube, TikTok, dan Instagram.">
 <link rel="icon" href="images/profil-orbitaly.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,7 +13,7 @@
 <style>
 /* VOICE  occasion: a cheerful creator's link page, warm and playful
    IDEA   a campfire poster: the page is a glowing card held up over a wall of flame
-   PICTURE the pixel-sky WELCOME banner and the Orbitaly logo at the top, fire rising from the bottom edge with drifting embers
+   PICTURE the pixel-sky banner and the Orbitaly logo at the top, fire rising from the bottom edge with drifting embers
    COLOUR one fixed fire palette: orange ground, ember red, flame yellow, cream card, dark brown ink
    TYPE   Lilita One (like the logo's chunky lettering) + Nunito
    LAYOUT one centred card up to 560px; banner, avatar overlapping it, name, three big link buttons */
@@ -40,13 +40,6 @@ main{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:clamp(16p
 .deco svg{position:absolute;display:block;shape-rendering:crispEdges;overflow:visible}
 .sp{opacity:0;animation:tw 3s steps(5) infinite}
 @keyframes tw{0%,100%{transform:scale(.2);opacity:0}45%,55%{transform:scale(1);opacity:1}}
-.wel{position:absolute;left:23.7%;top:36.5%;width:53.2%;height:15.733%;pointer-events:none}
-.wave{position:absolute;inset:0;container-type:inline-size;--n:28;--u:url(images/welcome-text.png);animation:pop 1s cubic-bezier(.34,1.7,.5,1) .15s both}
-@keyframes pop{0%{transform:scale(.1) rotate(-10deg);opacity:0}50%{opacity:1}100%{transform:none;opacity:1}}
-.sl{position:absolute;top:0;height:100%;left:calc(var(--i) * 100cqw / var(--n));width:calc(100cqw / var(--n) + 1px);background:var(--u) calc(var(--i) * -100cqw / var(--n)) 0/100cqw 100% no-repeat;animation:wv 1.6s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -2.4s / var(--n))}
-@keyframes wv{from{transform:translateY(-6%)}to{transform:translateY(6%)}}
-.sl::after{content:"";position:absolute;inset:0;background:url(images/welcome-shine.png) calc(var(--i) * -100cqw / var(--n)) 0/100cqw 100% no-repeat;opacity:0;animation:sh 3.6s linear infinite;animation-delay:calc(1.2s + var(--i) * .045s)}
-@keyframes sh{0%{opacity:0}3%{opacity:.9}9%{opacity:0}100%{opacity:0}}
 .who{position:relative;padding:0 24px 8px;text-align:center}
 .avatar{width:148px;height:148px;border-radius:50%;object-fit:cover;margin:-80px auto 0;display:block;border:6px solid var(--card);box-shadow:0 0 0 4px var(--orange),0 0 32px 6px rgba(255,150,40,.7);background:#fff}
 h1{font:400 clamp(46px,12vw,62px)/1.05 "Lilita One",Nunito,sans-serif;margin:6px 0 16px}
@@ -91,7 +84,7 @@ h1{font:400 clamp(46px,12vw,62px)/1.05 "Lilita One",Nunito,sans-serif;margin:6px
 .txt b{display:block;font:400 22px/1.1 "Lilita One",Nunito,sans-serif;letter-spacing:.01em}
 .txt span{display:block;color:var(--soft);font-weight:700;font-size:15px;overflow-wrap:anywhere}
 @media(max-width:420px){.who{padding:0 16px 6px}.avatar{width:124px;height:124px;margin-top:-66px}.links{padding:18px 14px 20px}.btn{gap:12px;min-height:70px}.ico{width:50px;height:50px;border-radius:14px}.ico svg{width:28px;height:28px}.yt .ico svg{width:32px;height:32px}.txt b{font-size:20px}}
-@media(prefers-reduced-motion:reduce){.tongues,.embers i,.wave,.sl,.sl::after,.ch,.ch::after{animation:none}.say .c,.cur{animation:none;opacity:1}.sp{animation:none;opacity:1}.embers{display:none}.btn,.btn::before,.btn::after{transition:none}.btn:is(:hover,:focus-visible)::before,.btn:is(:hover,:focus-visible) .ico,}
+@media(prefers-reduced-motion:reduce){.tongues,.embers i,.ch,.ch::after{animation:none}.say .c,.cur{animation:none;opacity:1}.sp{animation:none;opacity:1}.embers{display:none}.btn,.btn::before,.btn::after{transition:none}.btn:is(:hover,:focus-visible)::before,.btn:is(:hover,:focus-visible) .ico,}
 </style>
 </head>
 <body>
@@ -113,9 +106,8 @@ h1{font:400 clamp(46px,12vw,62px)/1.05 "Lilita One",Nunito,sans-serif;margin:6px
 <main>
   <article class="card">
     <div class="hero">
-      <img class="banner" src="images/welcome-bg.webp" alt="" width="1200" height="675">
+      <img class="banner" src="images/banner-langit.webp" alt="" width="1200" height="675">
       <div class="deco" id="deco" aria-hidden="true"></div>
-      <div class="wel" role="img" aria-label="WELCOME!"><div class="wave" id="wave"></div></div>
     </div>
     <div class="who">
       <img class="avatar" src="images/profil-orbitaly.jpg" alt="Logo Orbitaly: Charmander bermahkota dengan api di ekornya, berlatar langit biru" width="148" height="148">
@@ -204,12 +196,6 @@ h1{font:400 clamp(46px,12vw,62px)/1.05 "Lilita One",Nunito,sans-serif;margin:6px
     deco += pix(SPARK, 'sp', `left:${x}%;top:${y}%;width:${w}%;animation-delay:${(-i * 0.7).toFixed(2)}s`);
   });
   document.getElementById('deco').innerHTML = deco;
-
-  // Tulisan WELCOME! diiris jadi strip tipis supaya bisa bergelombang dan berkilau
-  const wave = document.getElementById('wave');
-  const N = 28;
-  wave.style.setProperty('--n', N);
-  wave.innerHTML = Array.from({ length: N }, (_, i) => `<span class="sl" style="--i:${i}"></span>`).join('');
 
   // Mahkota piksel di huruf O, seperti mahkota di logo
   const CROWN = [
