@@ -39,7 +39,7 @@ main{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:clamp(16p
 .deco svg{position:absolute;display:block;shape-rendering:crispEdges;overflow:visible}
 .sp{opacity:0;animation:tw 3s steps(5) infinite}
 @keyframes tw{0%,100%{transform:scale(.2);opacity:0}45%,55%{transform:scale(1);opacity:1}}
-.wel{position:absolute;left:23.7%;top:42.667%;width:53.2%;height:15.733%;pointer-events:none}
+.wel{position:absolute;left:23.7%;top:36.5%;width:53.2%;height:15.733%;pointer-events:none}
 .wave{position:absolute;inset:0;container-type:inline-size;--n:28;--u:url(images/welcome-text.png);animation:pop 1s cubic-bezier(.34,1.7,.5,1) .15s both}
 @keyframes pop{0%{transform:scale(.1) rotate(-10deg);opacity:0}50%{opacity:1}100%{transform:none;opacity:1}}
 .sl{position:absolute;top:0;height:100%;left:calc(var(--i) * 100cqw / var(--n));width:calc(100cqw / var(--n) + 1px);background:var(--u) calc(var(--i) * -100cqw / var(--n)) 0/100cqw 100% no-repeat;animation:wv 1.6s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -2.4s / var(--n))}
@@ -206,7 +206,7 @@ h1{font:400 clamp(46px,12vw,62px)/1.05 "Lilita One",Nunito,sans-serif;margin:6px
     '...w...'
   ];
   // [kiri %, atas %, lebar %] di langit terbuka, menjauh dari tulisan dan awan
-  const sparks = [[5, 9, 2.2], [17, 29, 1.8], [30, 15, 2.2], [51, 22, 1.8], [49, 34, 1.4], [66, 31, 2]];
+  const sparks = [[5, 9, 2.2], [17, 29, 1.8], [30, 15, 2.2], [51, 22, 1.8], [66, 27, 2]];
   const cols = ['#ffc83d', '#ff7a1a', '#fff6c8', '#e2380c'];
   let deco = '';
   sparks.forEach(([x, y, w], i) => {
