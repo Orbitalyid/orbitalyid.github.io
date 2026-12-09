@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbitaly</title>
+<meta name="claude:search" content="Halaman link-in-bio Orbitaly bertema api dan oranye, dengan banner WELCOME bergaya piksel yang hurufnya muncul memantul, bergelombang, dan berkilau, dihiasi api piksel, bintang berkedip, dan bara yang naik, serta logo Orbitaly di bagian atas dan nama Orbitaly bergradasi api dengan mahkota piksel yang hurufnya melompat bergantian. Kalimat sambutan muncul huruf demi huruf di kotak dialog ala game RPG. Pengunjung menekan tombol besar untuk membuka channel YouTube, TikTok, dan Instagram Orbitaly; tombol terisi api saat disorot dan memercikkan bara piksel saat diklik. Latar oranye menyala dengan lidah api bergerak dan bara yang beterbangan, mirip halaman Linktree.">
+<meta name="description" content="Semua link Orbitaly: YouTube, TikTok, dan Instagram.">
+<link rel="icon" href="images/logo-orbitaly.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&family=Pixelify+Sans:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a cheerful creator's link page, warm and playful
+   IDEA   a campfire poster: the page is a glowing card held up over a wall of flame
+   PICTURE the Welcome banner and the Orbitaly logo at the top, fire rising from the bottom edge with drifting embers
+   COLOUR one fixed fire palette: orange ground, ember red, flame yellow, cream card, dark brown ink
+   TYPE   Lilita One (like the logo's chunky lettering) + Nunito
+   LAYOUT one centred card up to 560px; banner, avatar overlapping it, name, three big link buttons */
+:root{color-scheme:light;--sky:#ffd9a8;--orange:#ff7a1a;--ember:#e2380c;--deep:#7a1a04;--flame:#ffc83d;--card:#fff6e6;--ink:#3a1406;--soft:#7a4a32;--line:#f3c999}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{min-height:100svh;color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;background:linear-gradient(180deg,#fff1dc 0%,var(--sky) 22%,#ffa552 55%,var(--orange) 75%,var(--ember) 100%) fixed}
+a{color:inherit}
+.fire{position:fixed;left:0;right:0;bottom:0;height:42svh;pointer-events:none;z-index:0}
+.fire svg{width:100%;height:100%;display:block}
+.tongues{transform-box:fill-box;transform-origin:50% 100%;animation:flick 1.6s ease-in-out infinite alternate}
+.t2{animation-duration:1.15s;animation-delay:-.4s}
+.t3{animation-duration:.85s;animation-delay:-.2s}
+@keyframes flick{0%{transform:scaleY(.9) skewX(-1.5deg)}50%{transform:scaleY(1.04) skewX(1deg)}100%{transform:scaleY(.95) skewX(2deg)}}
+.embers{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.embers i{position:absolute;bottom:-12px;width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,#fff3b0 0,var(--flame) 40%,rgba(255,122,26,0) 70%);animation:rise var(--d) linear infinite;animation-delay:var(--l);opacity:0}
+@keyframes rise{0%{transform:translate(0,0);opacity:0}10%{opacity:1}100%{transform:translate(var(--x),-95svh);opacity:0}}
+main{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:clamp(16px,4vw,40px) 16px 48px}
+.card{background:var(--card);border-radius:28px;overflow:hidden;box-shadow:0 0 0 4px var(--flame),0 0 0 8px var(--ember),0 24px 60px -20px rgba(122,26,4,.55)}
+.hero{position:relative;overflow:hidden;background:#fff;container-type:inline-size}
+.banner{display:block;width:100%;height:auto;aspect-ratio:1080/594;object-fit:cover;background:#fff}
+.sky{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;background:linear-gradient(180deg,#ffa94d 0%,#ffcf8f 18%,rgba(255,230,190,0) 40%)}
+.deco{position:absolute;inset:0;pointer-events:none}
+.deco svg{position:absolute;display:block;shape-rendering:crispEdges;overflow:visible}
+.pf{width:12%;top:50%;translate:0 -58%;transform-origin:50% 100%;animation:pf .7s steps(1) infinite}
+.pf.l{left:4.5%}
+.pf.r{right:4.5%;animation-delay:-.35s}
+@keyframes pf{0%{transform:scale(1,1)}33%{transform:scale(.92,1.1)}66%{transform:scale(1.05,.94)}}
+.sp{opacity:0;animation:tw 2.6s steps(5) infinite}
+@keyframes tw{0%,100%{transform:scale(.2);opacity:0}45%,55%{transform:scale(1);opacity:1}}
+.pe{position:absolute;bottom:-3%;width:var(--s);aspect-ratio:1;background:var(--c);box-shadow:0 0 0 1px #3a1406;opacity:0;animation:pr var(--d) steps(16) infinite;animation-delay:var(--l)}
+@keyframes pr{0%{transform:translateY(0);opacity:0}8%{opacity:1}80%{opacity:1}100%{transform:translateY(-44cqw);opacity:0}}
+.glow{position:absolute;left:16%;width:68%;top:26%;height:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(255,170,40,.8),rgba(255,170,40,0));animation:glow 2.2s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.4;transform:scale(.9)}to{opacity:1;transform:scale(1.08)}}
+.wel{position:absolute;left:20.046%;top:39.456%;width:60%;height:22.771%;pointer-events:none}
+.wave{position:absolute;inset:0;container-type:inline-size;--n:28;--u:url(images/welcome-text.png);animation:pop 1s cubic-bezier(.34,1.7,.5,1) .15s both}
+@keyframes pop{0%{transform:scale(.1) rotate(-10deg);opacity:0}50%{opacity:1}100%{transform:none;opacity:1}}
+.sl{position:absolute;top:0;height:100%;left:calc(var(--i) * 100cqw / var(--n));width:calc(100cqw / var(--n) + 1px);background:var(--u) calc(var(--i) * -100cqw / var(--n)) 0/100cqw 100% no-repeat;animation:wv 1.6s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -2.4s / var(--n))}
+@keyframes wv{from{transform:translateY(-6%)}to{transform:translateY(6%)}}
+.sl::after{content:"";position:absolute;inset:0;background:url(images/welcome-shine.png) calc(var(--i) * -100cqw / var(--n)) 0/100cqw 100% no-repeat;opacity:0;animation:sh 3.6s linear infinite;animation-delay:calc(1.2s + var(--i) * .045s)}
+@keyframes sh{0%{opacity:0}3%{opacity:.9}9%{opacity:0}100%{opacity:0}}
+.who{position:relative;padding:0 24px 8px;text-align:center}
+.avatar{width:148px;height:148px;border-radius:50%;object-fit:cover;margin:-80px auto 0;display:block;border:6px solid var(--card);box-shadow:0 0 0 4px var(--orange),0 0 32px 6px rgba(255,150,40,.7);background:#fff}
+h1{font:400 clamp(46px,12vw,62px)/1.05 "Lilita One",Nunito,sans-serif;margin:6px 0 16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ch{position:relative;display:inline-block;margin:0 .01em;color:#3a1406;transform-origin:50% 100%;text-shadow:.055em 0 0 #3a1406,-.055em 0 0 #3a1406,0 .055em 0 #3a1406,0 -.055em 0 #3a1406,.04em .04em 0 #3a1406,-.04em .04em 0 #3a1406,.04em -.04em 0 #3a1406,-.04em -.04em 0 #3a1406,0 .1em 0 #a3270a,.045em .1em 0 #a3270a,-.045em .1em 0 #a3270a,0 .15em 0 #3a1406,.05em .14em 0 #3a1406,-.05em .14em 0 #3a1406,0 .2em .35em rgba(255,110,20,.55);animation:hop 3s ease-in-out infinite;animation-delay:calc(1.4s + var(--i) * .08s)}
+.ch::after{content:attr(data-c);position:absolute;inset:0;text-shadow:none;color:transparent;-webkit-text-fill-color:transparent;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.95) 50%,transparent 58%) 100% 0/300% 100% no-repeat,linear-gradient(180deg,#fff7c2 10%,#ffd23f 38%,#ff9a1f 66%,#f0541a 92%);-webkit-background-clip:text;background-clip:text;animation:shn 3.4s ease-in-out infinite;animation-delay:calc(.8s + var(--i) * .07s)}
+@keyframes hop{0%,32%,100%{transform:none}10%{transform:translateY(-.16em) rotate(-5deg)}20%{transform:translateY(.02em) scale(1.06,.94)}26%{transform:translateY(-.03em)}}
+@keyframes shn{0%,55%{background-position:100% 0,0 0}85%,100%{background-position:0 0,0 0}}
+.cr{position:absolute;z-index:1;display:block;width:.5em;left:.02em;top:-.34em;rotate:-16deg;shape-rendering:crispEdges;overflow:visible}
+.say{position:relative;margin:6px auto 4px;max-width:440px;padding:14px 20px 16px;border-radius:10px;text-align:left;font:500 17px/1.5 "Pixelify Sans",Nunito,monospace;color:#fff6e6;background:linear-gradient(180deg,#53200b,#2c0e04);box-shadow:inset 0 2px 0 rgba(255,255,255,.14),0 0 0 3px var(--flame),0 0 0 6px var(--ink),0 6px 0 6px #a3270a,0 14px 30px -6px rgba(255,100,10,.55)}
+.say b{color:var(--flame);font-weight:600}
+.say .w{white-space:nowrap}
+.say .c{opacity:0;animation:typ .01s forwards;animation-delay:calc(1.3s + var(--k) * 32ms)}
+.cur{display:inline-block;margin-left:6px;color:var(--flame);font-size:.75em;opacity:0;animation:typ .01s forwards,bob .7s steps(1) infinite;animation-delay:calc(1.3s + var(--k) * 32ms),calc(1.3s + var(--k) * 32ms)}
+@keyframes typ{to{opacity:1}}
+@keyframes bob{0%{transform:none}50%{transform:translateY(3px)}}
+.links{list-style:none;margin:0;padding:24px 20px 24px;display:grid;gap:14px}
+.btn{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;min-height:76px;padding:12px 16px 12px 12px;border-radius:20px;text-decoration:none;background:#fff;border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);transition:transform .25s cubic-bezier(.3,1.6,.5,1),box-shadow .25s;-webkit-tap-highlight-color:transparent}
+.btn>span{position:relative;z-index:2}
+.btn::before{content:"";position:absolute;left:0;right:0;top:0;height:calc(100% + 18px);z-index:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 18'%3E%3Cpath fill='%23ffc83d' d='M0 18C2 12 6 10 5 3C9 7 11 11 11 18ZM9 18C12 11 17 9 20 0C23 8 28 11 31 18ZM29 18C31 13 35 11 36 5C38 9 40 12 40 18Z'/%3E%3C/svg%3E") 0 0/40px 18px repeat-x,linear-gradient(180deg,#ffc83d,#ff9a1f 65%,#ff6a12) 0 17px/100% calc(100% - 17px) no-repeat;transform:translateY(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.btn::after{content:"";position:absolute;top:-30%;bottom:-30%;left:-45%;width:28%;z-index:1;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.8),rgba(255,255,255,0));transform:skewX(-20deg);transition:left .7s ease .1s}
+.btn:is(:hover,:focus-visible){transform:translateY(-3px) scale(1.02);box-shadow:0 8px 0 var(--ink),0 14px 34px -6px rgba(255,100,10,.85)}
+.btn:is(:hover,:focus-visible)::before{transform:translateY(-18px);animation:lick .5s steps(3) infinite}
+.btn:is(:hover,:focus-visible)::after{left:135%}
+.btn:is(:hover,:focus-visible) .txt span{color:var(--ink)}
+.btn:is(:hover,:focus-visible) .ico{animation:jig .55s ease-in-out}
+.btn:active{transform:translateY(4px) scale(.98);box-shadow:0 1px 0 var(--ink);transition-duration:.06s}
+.btn:focus-visible{outline:4px solid var(--flame);outline-offset:3px}
+@keyframes lick{to{background-position:40px 0,0 17px}}
+@keyframes jig{0%,100%{transform:none}25%{transform:rotate(-12deg) scale(1.15)}50%{transform:rotate(10deg) scale(1.15)}75%{transform:rotate(-4deg) scale(1.05)}}
+.fx{position:fixed;inset:0;pointer-events:none;z-index:10;overflow:hidden}
+.fx i{position:absolute;display:block}
+.fx .spark{box-shadow:0 0 0 1.5px #3a1406}
+.fx .ring{width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;border:4px solid var(--flame);box-shadow:0 0 0 3px var(--orange),0 0 24px 6px rgba(255,140,30,.6)}
+.ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff;border:2px solid var(--ink)}
+.ico svg{width:28px;height:28px}
+.yt .ico{background:#ff0033}
+.tt .ico{background:#111}
+.ig .ico{background:linear-gradient(45deg,#feda75,#fa7e1e 30%,#d62976 60%,#962fbf 85%,#4f5bd5)}
+.txt b{display:block;font:400 22px/1.1 "Lilita One",Nunito,sans-serif;letter-spacing:.01em}
+.txt span{display:block;color:var(--soft);font-weight:700;font-size:15px;overflow-wrap:anywhere}
+.go{flex:none;width:48px;height:48px;display:grid;place-items:center}
+.orb{width:46px;height:46px;border-radius:50%;overflow:hidden;display:grid;place-items:center;color:#fff;border:2.5px solid var(--ink);background:radial-gradient(circle at 34% 28%,#fff6c8 0 9%,#ffc83d 27%,#ff8a1f 56%,#e2380c 92%);box-shadow:inset 0 -5px 0 rgba(122,26,4,.35),inset 0 3px 0 rgba(255,255,255,.55),0 0 12px 1px rgba(255,120,20,.55);animation:orb 1.4s ease-in-out infinite alternate}
+.orb>svg{width:18px;height:18px}
+.orb .arw{width:24px;height:auto;display:block;shape-rendering:crispEdges;animation:nudge 1.2s steps(1) infinite}
+.btn:is(:hover,:focus-visible) .orb{background:radial-gradient(circle at 34% 28%,#fff 0 14%,#fff2a8 32%,#ffc83d 58%,#ff7a1a 92%)}
+.btn:is(:hover,:focus-visible) .orb>svg{animation:fly .6s ease-in-out}
+@keyframes orb{to{transform:scale(1.06)}}
+@keyframes nudge{0%,100%{transform:none}50%{transform:translate(2px,-2px)}}
+@keyframes fly{0%{transform:none}45%{transform:translate(170%,-170%)}46%{transform:translate(-170%,170%)}100%{transform:none}}
+@media(max-width:420px){.who{padding:0 16px 6px}.avatar{width:124px;height:124px;margin-top:-66px}.links{padding:18px 14px 20px}.btn{gap:12px;min-height:70px}.ico{width:46px;height:46px}.txt b{font-size:20px}.go{width:44px;height:44px}.orb{width:42px;height:42px}}
+@media(prefers-reduced-motion:reduce){.tongues,.embers i,.pf,.pe,.glow,.wave,.sl,.sl::after,.ch,.ch::after{animation:none}.say .c,.cur{animation:none;opacity:1}.sp{animation:none;opacity:1}.pe{display:none}.embers{display:none}.btn,.btn::before,.btn::after{transition:none}.btn:is(:hover,:focus-visible)::before,.btn:is(:hover,:focus-visible) .ico,.btn:is(:hover,:focus-visible) .orb>svg,.orb,.orb .arw{animation:none}}
+</style>
+</head>
+<body>
+
+<div class="fire" aria-hidden="true">
+  <svg id="fire" viewBox="0 0 1200 300" preserveAspectRatio="none">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a1f"/><stop offset="1" stop-color="#b3200a"/></linearGradient>
+      <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a2e"/><stop offset="1" stop-color="#f04a12"/></linearGradient>
+      <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#ffab2e"/></linearGradient>
+    </defs>
+    <g class="tongues t1" id="l1" fill="url(#g1)"></g>
+    <g class="tongues t2" id="l2" fill="url(#g2)"></g>
+    <g class="tongues t3" id="l3" fill="url(#g3)"></g>
+  </svg>
+</div>
+<div class="embers" id="embers" aria-hidden="true"></div>
+
+<main>
+  <article class="card">
+    <div class="hero">
+      <img class="banner" src="images/welcome-bg.jpg" alt="" width="1080" height="594">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="glow" aria-hidden="true"></div>
+      <div class="deco" id="deco" aria-hidden="true"></div>
+      <div class="wel" role="img" aria-label="WELCOME!"><div class="wave" id="wave"></div></div>
+    </div>
+    <div class="who">
+      <img class="avatar" src="images/logo-orbitaly.jpg" alt="Logo Orbitaly: Charmander bermahkota dengan api di ekornya" width="148" height="148">
+      <h1><span class="sr">Orbitaly</span><span aria-hidden="true"><span class="ch" data-c="O" style="--i:0">O</span><span class="ch" data-c="r" style="--i:1">r</span><span class="ch" data-c="b" style="--i:2">b</span><span class="ch" data-c="i" style="--i:3">i</span><span class="ch" data-c="t" style="--i:4">t</span><span class="ch" data-c="a" style="--i:5">a</span><span class="ch" data-c="l" style="--i:6">l</span><span class="ch" data-c="y" style="--i:7">y</span></span></h1>
+      <p class="say" id="say">Tonton videonya, ikuti keseruannya. Semua channel <b>Orbitaly</b> ada di sini.</p>
+    </div>
+
+    <ul class="links">
+      <li>
+        <a class="btn yt" href="https://www.youtube.com/@Orbitaly" target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5" fill="currentColor"/><path d="M10 8.6v6.8l5.8-3.4z" fill="#ff0033"/></svg></span>
+          <span class="txt"><b>YouTube</b><span>@Orbitaly</span></span>
+          <span class="go"><span class="orb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </a>
+      </li>
+      <li>
+        <a class="btn tt" href="https://www.tiktok.com/@orbitaly_id" target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span>
+          <span class="txt"><b>TikTok</b><span>@orbitaly_id</span></span>
+          <span class="go"><span class="orb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </a>
+      </li>
+      <li>
+        <a class="btn ig" href="https://www.instagram.com/orbitaly_id" target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/></svg></span>
+          <span class="txt"><b>Instagram</b><span>@orbitaly_id</span></span>
+          <span class="go"><span class="orb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        </a>
+      </li>
+    </ul>
+
+  </article>
+</main>
+
+<script>
+{
+  // Lidah api: tiga lapisan dari belakang (merah) ke depan (kuning)
+  let seed = 7;
+  const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const layer = (id, count, minH, maxH) => {
+    const g = document.getElementById(id);
+    const step = 1200 / count;
+    let d = '';
+    for (let i = -1; i <= count; i++) {
+      const x = i * step + rnd() * step * 0.6;
+      const w = step * (0.75 + rnd() * 0.5);
+      const h = minH + rnd() * (maxH - minH);
+      const lean = (rnd() - 0.5) * w * 0.8;
+      d += `M${x - w},300 C${x - w * 0.7},${300 - h * 0.45} ${x + lean - w * 0.25},${300 - h * 0.7} ${x + lean},${300 - h} C${x + lean + w * 0.3},${300 - h * 0.65} ${x + w * 0.75},${300 - h * 0.4} ${x + w},300 Z `;
+    }
+    g.innerHTML = `<path d="${d}"/>`;
+  };
+  layer('l1', 9, 170, 290);
+  layer('l2', 12, 110, 220);
+  layer('l3', 16, 50, 140);
+
+  // Bara api yang beterbangan
+  const box = document.getElementById('embers');
+  let html = '';
+  for (let i = 0; i < 26; i++) {
+    const s = (4 + rnd() * 8).toFixed(1);
+    html += `<i style="left:${(rnd() * 100).toFixed(1)}%;--s:${s}px;--d:${(6 + rnd() * 8).toFixed(1)}s;--l:${(-rnd() * 14).toFixed(1)}s;--x:${((rnd() - 0.5) * 160).toFixed(0)}px"></i>`;
+  }
+  box.innerHTML = html;
+
+  // Ornamen piksel di banner WELCOME!
+  const PAL = { K: '#3a1406', R: '#e2380c', O: '#ff7a1a', Y: '#ffc83d', W: '#fff6c8' };
+  const pix = (rows, cls, style) => {
+    let r = '';
+    rows.forEach((row, y) => [...row].forEach((c, x) => {
+      if (PAL[c]) r += `<rect x="${x}" y="${y}" width="1" height="1" fill="${PAL[c]}"/>`;
+    }));
+    return `<svg class="${cls}" style="${style}" viewBox="0 0 ${rows[0].length} ${rows.length}">${r}</svg>`;
+  };
+  const FLAME = [
+    '....KK....',
+    '...KRRK...',
+    '..KRRRRK..',
+    '..KROORK..',
+    '.KRROORRK.',
+    '.KROOOORK.',
+    'KROOYYOORK',
+    'KROYYYYORK',
+    'KROYWWYORK',
+    'KROYWWYORK',
+    '.KROYYORK.',
+    '..KRRRRK..',
+    '...KKKK...'
+  ];
+  const STAR = [
+    '....K....',
+    '...KYK...',
+    '...KYK...',
+    '.KKYWYKK.',
+    'KYYWWWYYK',
+    '.KKYWYKK.',
+    '...KYK...',
+    '...KYK...',
+    '....K....'
+  ];
+  // [kiri %, atas %, lebar %] — di area putih, menjauh dari tulisan
+  const stars = [[7, 12, 3.4], [19, 30, 2.4], [32, 8, 2.8], [49, 21, 2.2], [65, 7, 3], [79, 28, 2.4], [91, 10, 3.4], [3, 66, 2.6], [94, 68, 2.6]];
+  let deco = pix(FLAME, 'pf l', '') + pix(FLAME, 'pf r', '');
+  stars.forEach(([x, y, w], i) => {
+    deco += pix(STAR, 'sp', `left:${x}%;top:${y}%;width:${w}%;animation-delay:${(-i * 0.55).toFixed(2)}s`);
+  });
+  const cols = ['#ffc83d', '#ff7a1a', '#fff6c8', '#e2380c'];
+  for (let i = 0; i < 14; i++) {
+    deco += `<i class="pe" style="left:${(3 + rnd() * 94).toFixed(1)}%;--s:${(0.8 + rnd() * 0.9).toFixed(2)}%;--c:${cols[i % 4]};--d:${(2.8 + rnd() * 2.5).toFixed(1)}s;--l:${(-rnd() * 5).toFixed(1)}s"></i>`;
+  }
+  document.getElementById('deco').innerHTML = deco;
+
+  // Tulisan WELCOME! diiris jadi strip tipis supaya bisa bergelombang dan berkilau
+  const wave = document.getElementById('wave');
+  const N = 28;
+  wave.style.setProperty('--n', N);
+  wave.innerHTML = Array.from({ length: N }, (_, i) => `<span class="sl" style="--i:${i}"></span>`).join('');
+
+  // Mahkota piksel di huruf O, seperti mahkota di logo
+  const CROWN = [
+    '.K...K...K.',
+    'KYK.KYK.KYK',
+    'KYYKYYYKYYK',
+    'KYYYYYYYYYK',
+    'KYOYYRYYOYK',
+    'KYYYYYYYYYK',
+    'KKKKKKKKKKK'
+  ];
+  document.querySelector('.ch').insertAdjacentHTML('beforeend', pix(CROWN, 'cr', ''));
+
+  // Kotak dialog: tiap huruf dibungkus supaya muncul satu per satu seperti diketik
+  const say = document.getElementById('say');
+  let k = 0;
+  const wrap = node => {
+    [...node.childNodes].forEach(n => {
+      if (n.nodeType !== 3) { wrap(n); return; }
+      const frag = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(part => {
+        if (!part) return;
+        if (/^\s+$/.test(part)) { frag.append(part); k++; return; }
+        const w = document.createElement('span');
+        w.className = 'w';
+        [...part].forEach(ch => {
+          const c = document.createElement('span');
+          c.className = 'c';
+          c.style.setProperty('--k', k++);
+          c.textContent = ch;
+          w.append(c);
+        });
+        frag.append(w);
+      });
+      n.replaceWith(frag);
+    });
+  };
+  wrap(say);
+  const words = say.querySelectorAll('.w');
+  words[words.length - 1].insertAdjacentHTML('beforeend', `<span class="cur" aria-hidden="true" style="--k:${k}">&#9660;</span>`);
+
+  // Bola api piksel dengan panah piksel di dalamnya
+  const outline = rows => rows.map((row, y) => [...row].map((c, x) => {
+    if (c !== '.') return c;
+    for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) if ((rows[y + dy] || '')[x + dx] === 'W') return 'K';
+    return '.';
+  }).join(''));
+  const ARROW = outline([
+    '............',
+    '.....WWWWWW.',
+    '......WWWWW.',
+    '.......WWWW.',
+    '......WWWWW.',
+    '.....WW..WW.',
+    '....WW....W.',
+    '...WW.......',
+    '..WW........',
+    '.WW.........',
+    '............'
+  ]);
+  document.querySelectorAll('.go').forEach(g => {
+    g.querySelector('.orb').innerHTML = pix(ARROW, 'arw', '');
+  });
+
+  // Ledakan percikan api piksel saat tombol akun dipilih
+  const fx = document.createElement('div');
+  fx.className = 'fx';
+  fx.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(fx);
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const burst = (x, y) => {
+    const ring = document.createElement('i');
+    ring.className = 'ring';
+    ring.style.cssText = `left:${x}px;top:${y}px`;
+    fx.appendChild(ring);
+    ring.animate([{ transform: 'scale(.2)', opacity: 1 }, { transform: 'scale(2.8)', opacity: 0 }], { duration: 520, easing: 'cubic-bezier(.2,.7,.3,1)' }).onfinish = () => ring.remove();
+    for (let i = 0; i < 24; i++) {
+      const p = document.createElement('i');
+      const s = 5 + Math.random() * 8;
+      p.className = 'spark';
+      p.style.cssText = `left:${x}px;top:${y}px;width:${s}px;height:${s}px;margin:${-s / 2}px 0 0 ${-s / 2}px;background:${cols[i % cols.length]}`;
+      fx.appendChild(p);
+      const a = Math.random() * Math.PI * 2;
+      const d = 50 + Math.random() * 100;
+      const dx = Math.cos(a) * d;
+      const dy = Math.sin(a) * d - 40;
+      const rot = (Math.random() - 0.5) * 360;
+      p.animate([
+        { transform: 'translate(0,0) rotate(0)', opacity: 1 },
+        { transform: `translate(${dx}px,${dy}px) rotate(${rot / 2}deg)`, opacity: 1, offset: 0.55 },
+        { transform: `translate(${dx * 1.15}px,${dy + 60}px) rotate(${rot}deg) scale(.4)`, opacity: 0 }
+      ], { duration: 750 + Math.random() * 350, easing: 'cubic-bezier(.15,.75,.35,1)' }).onfinish = () => p.remove();
+    }
+  };
+  document.querySelectorAll('.btn').forEach(b => b.addEventListener('click', e => {
+    if (calm.matches) return;
+    const r = b.getBoundingClientRect();
+    const x = e.detail ? e.clientX : r.left + r.width / 2;
+    const y = e.detail ? e.clientY : r.top + r.height / 2;
+    burst(x, y);
+    b.animate([{ transform: 'scale(.95)' }, { transform: 'scale(1.05)' }, { transform: 'scale(1)' }], { duration: 380, easing: 'ease-out' });
+  }));
+}
+</script>
+</body>
+</html>
